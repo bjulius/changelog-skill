@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:support.claude.com)",
+      "Bash(xcopy:*)",
+      "Bash(robocopy:*)",
+      "Bash(skill list)",
+      "Bash(\"/c/Users/brjul/AppData/Local/Programs/Python/Python313/python.exe\" \"C:/Users/brjul/.claude/skills/everything-search/scripts/search.py\" \"SKILL.md|Skill.md\" --limit 30)",
+      "Skill(skill-evaluator)"
+    ]
+  },
+  "outputStyle": "Explanatory"
+}
