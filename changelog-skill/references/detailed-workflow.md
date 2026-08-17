@@ -37,13 +37,13 @@ Include multiple changes per release when warranted. Determine significance base
 ## State Management
 
 ### Reading Last Check Date
-- Location: `.claude/last-check.txt` in current project directory
+- Location: `~/.claude/changelog-last-check.txt` (user-global, not project-local)
 - Format: ISO date (e.g., `2025-01-15`)
 - Default: If file doesn't exist, use 30 days before today
 
 ### Updating Last Check Date
 - Write today's date in ISO format (YYYY-MM-DD)
-- Create `.claude/` directory if it doesn't exist
+- `~/.claude/` always exists, so no directory creation is needed
 
 ## Data Source
 
